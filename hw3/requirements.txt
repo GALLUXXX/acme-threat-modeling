@@ -1,0 +1,10 @@
+# versions used for the results in the report (Python 3.13.18, Graphviz 2.43.0)
+networkx==3.7
+jsonschema==4.26.0
+matplotlib==3.11.2
+numpy==2.5.3
+PuLP==4.3.1
+highspy==1.16.1
+pytest==9.1.1
+reportlab==5.0.1
+pillow==13.0.0.post1
