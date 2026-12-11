@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+output/_*.png
+# 55 MB, downloaded and checksum-verified by script/fetch_data.py
+data/raw/enterprise-attack-20.1.json
+data/raw/attack_index.json
