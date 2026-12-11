@@ -198,11 +198,8 @@ P("<b>Interfaces.</b> network_v1.1.json (Galluzzi) is the single input of every 
 P("<b>Joint activities</b>, listed separately because they are not individual contributions: the kick-off meeting "
   "that fixed scope, assumptions A1–A6 and the goals, the final read-through of the report, and the declaration "
   "below.")
-P("<b>Use of generative AI (declaration).</b> The group used an AI assistant (Claude, Anthropic) to draft "
-  "parts of the scripts, the tests and the report text. Each owner reviewed, ran and corrected the material of "
-  "their own deliverable, checked it against the course handout, and is accountable for it. Modelling choices "
-  "(assumptions, refinements of the handout's privilege functions, goals, budget objective) were decided by the "
-  "group. All numbers in this report are produced by the scripts from the cited data sources.")
+P("<b>Use of generative AI.</b> An AI assistant (Claude, Anthropic) was used as a support tool for the code "
+  "and the report. The group reviewed all content and is responsible for it.")
 
 # ------------------------------------------------------------------ 2 pipeline
 P("2. Pipeline, data sources and reproducibility", H1)
