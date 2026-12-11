@@ -1,0 +1,134 @@
+{
+  "versions": {
+    "attack_enterprise": "20.1",
+    "capec": "3.9",
+    "ctid_kev_mapping": "KEV 07/28/2025 / ATT&CK 16.1",
+    "kev_catalog": "2026.12.09"
+  },
+  "unique_cves": 22,
+  "cve_instances": 24,
+  "mapped_primary": {
+    "count": 6,
+    "pct": 27.3,
+    "cves": [
+      "CVE-2012-2122",
+      "CVE-2017-7494",
+      "CVE-2020-1472",
+      "CVE-2021-22205",
+      "CVE-2021-34527",
+      "CVE-2022-22965"
+    ]
+  },
+  "mapped_alternative": {
+    "count": 9,
+    "pct": 40.9,
+    "cves": [
+      "CVE-2017-5638",
+      "CVE-2018-7600",
+      "CVE-2019-0708",
+      "CVE-2019-11510",
+      "CVE-2021-26855",
+      "CVE-2021-4034",
+      "CVE-2021-41773",
+      "CVE-2021-44228",
+      "CVE-2022-26134"
+    ]
+  },
+  "mapped_total": {
+    "count": 15,
+    "pct": 68.2
+  },
+  "unmapped": {
+    "count": 7,
+    "pct": 31.8,
+    "cves": {
+      "CVE-2011-2523": "hop3: CAPEC-6, CAPEC-15, CAPEC-43, CAPEC-88, CAPEC-108 carry no ATT&CK taxonomy mapping; not in the CTID KEV mapping set (CVE not in CISA KEV)",
+      "CVE-2016-5195": "hop3: CAPEC-26, CAPEC-29 carry no ATT&CK taxonomy mapping; not in the CTID KEV mapping set",
+      "CVE-2017-0144": "hop2: generic CWE skipped: CWE-20(51 CAPECs); no CAPEC 3.9 attack pattern lists the remaining CWEs as related weakness; not in the CTID KEV mapping set",
+      "CVE-2018-15473": "hop3: CAPEC-26, CAPEC-29 carry no ATT&CK taxonomy mapping; not in the CTID KEV mapping set (CVE not in CISA KEV)",
+      "CVE-2021-3156": "hop2: no CAPEC 3.9 attack pattern lists CWE-193 as related weakness; not in the CTID KEV mapping set",
+      "CVE-2021-43798": "hop3: CAPEC-64, CAPEC-76, CAPEC-78, CAPEC-79, CAPEC-126 carry no ATT&CK taxonomy mapping; not in the CTID KEV mapping set",
+      "CVE-2022-0847": "hop3: CAPEC-26, CAPEC-29 carry no ATT&CK taxonomy mapping; not in the CTID KEV mapping set"
+    },
+    "analyst_suggestion_not_counted": {
+      "CVE-2011-2523": "T1190 Exploit Public-Facing Application (vsftpd backdoor on internet-facing FTP)",
+      "CVE-2016-5195": "T1068 Exploitation for Privilege Escalation (Dirty COW kernel race)",
+      "CVE-2017-0144": "T1210 Exploitation of Remote Services (EternalBlue SMBv1)",
+      "CVE-2018-15473": "T1087 Account Discovery / T1589.003 Gather Victim Identity Information: Employee Names",
+      "CVE-2021-3156": "T1068 Exploitation for Privilege Escalation (Baron Samedit sudo heap overflow)",
+      "CVE-2021-43798": "T1083 File and Directory Discovery + T1552.001 Credentials In Files (Grafana path traversal)",
+      "CVE-2022-0847": "T1068 Exploitation for Privilege Escalation (Dirty Pipe kernel bug)"
+    }
+  },
+  "hop1_sources": {
+    "NVD": 18,
+    "CISA KEV": 3,
+    "CNA (in NVD record)": 1
+  },
+  "primary_chain_breaks": {
+    "CVE-2011-2523": "hop3: CAPEC-6, CAPEC-15, CAPEC-43, CAPEC-88, CAPEC-108 carry no ATT&CK taxonomy mapping; not in the CTID KEV mapping set (CVE not in CISA KEV)",
+    "CVE-2016-5195": "hop3: CAPEC-26, CAPEC-29 carry no ATT&CK taxonomy mapping; not in the CTID KEV mapping set",
+    "CVE-2017-0144": "hop2: generic CWE skipped: CWE-20(51 CAPECs); no CAPEC 3.9 attack pattern lists the remaining CWEs as related weakness; not in the CTID KEV mapping set",
+    "CVE-2017-5638": "hop2: no CAPEC 3.9 attack pattern lists CWE-755 as related weakness",
+    "CVE-2018-15473": "hop3: CAPEC-26, CAPEC-29 carry no ATT&CK taxonomy mapping; not in the CTID KEV mapping set (CVE not in CISA KEV)",
+    "CVE-2018-7600": "hop2: generic CWE skipped: CWE-20(51 CAPECs); no CAPEC 3.9 attack pattern lists the remaining CWEs as related weakness",
+    "CVE-2019-0708": "hop2: no CAPEC 3.9 attack pattern lists CWE-416 as related weakness",
+    "CVE-2019-11510": "hop3: CAPEC-64, CAPEC-76, CAPEC-78, CAPEC-79, CAPEC-126 carry no ATT&CK taxonomy mapping",
+    "CVE-2021-26855": "hop3: CAPEC-664 carry no ATT&CK taxonomy mapping",
+    "CVE-2021-3156": "hop2: no CAPEC 3.9 attack pattern lists CWE-193 as related weakness; not in the CTID KEV mapping set",
+    "CVE-2021-4034": "hop3: CAPEC-540 carry no ATT&CK taxonomy mapping",
+    "CVE-2021-41773": "hop3: CAPEC-64, CAPEC-76, CAPEC-78, CAPEC-79, CAPEC-126 carry no ATT&CK taxonomy mapping",
+    "CVE-2021-43798": "hop3: CAPEC-64, CAPEC-76, CAPEC-78, CAPEC-79, CAPEC-126 carry no ATT&CK taxonomy mapping; not in the CTID KEV mapping set",
+    "CVE-2021-44228": "hop2: no CAPEC 3.9 attack pattern lists CWE-917 as related weakness",
+    "CVE-2022-0847": "hop3: CAPEC-26, CAPEC-29 carry no ATT&CK taxonomy mapping; not in the CTID KEV mapping set",
+    "CVE-2022-26134": "hop2: no CAPEC 3.9 attack pattern lists CWE-917 as related weakness"
+  },
+  "distinct_techniques": 33,
+  "technique_stride": {
+    "T1005 Data from Local System": "I",
+    "T1021 Remote Services": "SE",
+    "T1027.006 HTML Smuggling": "R",
+    "T1027.009 Embedded Payloads": "R",
+    "T1040 Network Sniffing": "SI",
+    "T1059 Command and Scripting Interpreter": "E",
+    "T1059.004 Unix Shell": "E",
+    "T1068 Exploitation for Privilege Escalation": "E",
+    "T1078 Valid Accounts": "STRE",
+    "T1078.001 Default Accounts": "STRE",
+    "T1083 File and Directory Discovery": "I",
+    "T1090 Proxy": "E",
+    "T1110 Brute Force": "SI",
+    "T1110.001 Password Guessing": "SI",
+    "T1114.002 Remote Email Collection": "I",
+    "T1133 External Remote Services": "STE",
+    "T1134 Access Token Manipulation": "SRE",
+    "T1185 Browser Session Hijacking": "I",
+    "T1190 Exploit Public-Facing Application": "E",
+    "T1210 Exploitation of Remote Services": "E",
+    "T1485 Data Destruction": "D",
+    "T1486 Data Encrypted for Impact": "D",
+    "T1496 Resource Hijacking": "D",
+    "T1498 Network Denial of Service": "D",
+    "T1505.003 Web Shell": "T",
+    "T1548 Abuse Elevation Control Mechanism": "E",
+    "T1550.001 Application Access Token": "SE",
+    "T1552.001 Credentials In Files": "SI",
+    "T1552.004 Private Keys": "SI",
+    "T1557 Adversary-in-the-Middle": "SI",
+    "T1563 Remote Service Session Hijacking": "E",
+    "T1564.009 Resource Forking": "R",
+    "T1608.001 Upload Malware": ""
+  },
+  "parent_ascension_experiment": {
+    "parent_depth_0": {
+      "primary_mapped": 6,
+      "comparable_with_ctid": 3,
+      "agree_with_ctid": 1
+    },
+    "parent_depth_2": {
+      "primary_mapped": 11,
+      "comparable_with_ctid": 6,
+      "agree_with_ctid": 1
+    }
+  }
+}

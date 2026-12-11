@@ -1,0 +1,23 @@
+cve,hosts,hop1_source,cwe,generic_cwe_skipped,capec,status,techniques,tactics,ctid_techniques,agreement_with_ctid,explanation
+CVE-2011-2523,H05,NVD,CWE-78,,CAPEC-6 CAPEC-15 CAPEC-43 CAPEC-88 CAPEC-108,UNMAPPED,,,,,"hop3: CAPEC-6, CAPEC-15, CAPEC-43, CAPEC-88, CAPEC-108 carry no ATT&CK taxonomy mapping; not in the CTID KEV mapping set (CVE not in CISA KEV)"
+CVE-2012-2122,H20,NVD,CWE-287,,CAPEC-22 CAPEC-57 CAPEC-94 CAPEC-114 CAPEC-115 CAPEC-151 CAPEC-194 CAPEC-593 CAPEC-633 CAPEC-650,mapped (CVE>CWE>CAPEC>ATT&CK),T1040 T1134 T1185 T1505.003 T1548 T1550.001 T1557 T1563,collection credential-access discovery lateral-movement persistence privilege-escalation stealth,,,
+CVE-2016-5195,H20,NVD,CWE-362,,CAPEC-26 CAPEC-29,UNMAPPED,,,,,"hop3: CAPEC-26, CAPEC-29 carry no ATT&CK taxonomy mapping; not in the CTID KEV mapping set"
+CVE-2017-0144,H07,CISA KEV,CWE-20,CWE-20(51 CAPECs),,UNMAPPED,,,,,hop2: generic CWE skipped: CWE-20(51 CAPECs); no CAPEC 3.9 attack pattern lists the remaining CWEs as related weakness; not in the CTID KEV mapping set
+CVE-2017-5638,H17,NVD,CWE-755,,,mapped (alternative: CTID KEV>ATT&CK),T1005 T1059 T1190,collection execution initial-access,T1005 T1059 T1190,,hop2: no CAPEC 3.9 attack pattern lists CWE-755 as related weakness
+CVE-2017-7494,H14,NVD,CWE-94,,CAPEC-35 CAPEC-77 CAPEC-242,mapped (CVE>CWE>CAPEC>ATT&CK),T1027.006 T1027.009 T1564.009,stealth,,,
+CVE-2018-15473,H26,NVD,CWE-362,,CAPEC-26 CAPEC-29,UNMAPPED,,,,,"hop3: CAPEC-26, CAPEC-29 carry no ATT&CK taxonomy mapping; not in the CTID KEV mapping set (CVE not in CISA KEV)"
+CVE-2018-7600,H24,NVD,CWE-20,CWE-20(51 CAPECs),,mapped (alternative: CTID KEV>ATT&CK),T1059 T1190 T1485 T1496,execution impact initial-access,T1059 T1190 T1485 T1496,,hop2: generic CWE skipped: CWE-20(51 CAPECs); no CAPEC 3.9 attack pattern lists the remaining CWEs as related weakness
+CVE-2019-0708,H08,NVD,CWE-416,,,mapped (alternative: CTID KEV>ATT&CK),T1059.004 T1133 T1498,execution impact initial-access persistence,T1059.004 T1133 T1498,,hop2: no CAPEC 3.9 attack pattern lists CWE-416 as related weakness
+CVE-2019-11510,H04,NVD,CWE-22,,CAPEC-64 CAPEC-76 CAPEC-78 CAPEC-79 CAPEC-126,mapped (alternative: CTID KEV>ATT&CK),T1059 T1083 T1133 T1552.001,credential-access discovery execution initial-access persistence,T1059 T1083 T1133 T1552.001,,"hop3: CAPEC-64, CAPEC-76, CAPEC-78, CAPEC-79, CAPEC-126 carry no ATT&CK taxonomy mapping"
+CVE-2020-1472,H13,CISA KEV,CWE-330,,CAPEC-59 CAPEC-112 CAPEC-485,mapped (CVE>CWE>CAPEC>ATT&CK),T1110 T1552.004,credential-access,T1021 T1068 T1087.002 T1110 T1133 T1486,1/2 techniques shared (parent level),
+CVE-2021-22205,H16,NVD,CWE-94,,CAPEC-35 CAPEC-77 CAPEC-242,mapped (CVE>CWE>CAPEC>ATT&CK),T1027.006 T1027.009 T1564.009,stealth,T1059 T1190 T1496 T1498,0/3 techniques shared (parent level),
+CVE-2021-26855,H03,NVD,CWE-918,,CAPEC-664,mapped (alternative: CTID KEV>ATT&CK),T1005 T1090 T1133 T1505.003,collection command-and-control initial-access persistence,T1005 T1090 T1133 T1505.003,,hop3: CAPEC-664 carry no ATT&CK taxonomy mapping
+CVE-2021-3156,H11 H25,NVD,CWE-193,,,UNMAPPED,,,,,hop2: no CAPEC 3.9 attack pattern lists CWE-193 as related weakness; not in the CTID KEV mapping set
+CVE-2021-34527,H10,CISA KEV,CWE-269,,CAPEC-58 CAPEC-122 CAPEC-233,mapped (CVE>CWE>CAPEC>ATT&CK),T1548,privilege-escalation,,,
+CVE-2021-4034,H09 H21,NVD,CWE-125 CWE-787,,CAPEC-540,mapped (alternative: CTID KEV>ATT&CK),T1068,privilege-escalation,T1068,,hop3: CAPEC-540 carry no ATT&CK taxonomy mapping
+CVE-2021-41773,H01,NVD,CWE-22,,CAPEC-64 CAPEC-76 CAPEC-78 CAPEC-79 CAPEC-126,mapped (alternative: CTID KEV>ATT&CK),T1059 T1210,execution lateral-movement,T1059 T1210,,"hop3: CAPEC-64, CAPEC-76, CAPEC-78, CAPEC-79, CAPEC-126 carry no ATT&CK taxonomy mapping"
+CVE-2021-43798,H27,CNA (in NVD record),CWE-22,,CAPEC-64 CAPEC-76 CAPEC-78 CAPEC-79 CAPEC-126,UNMAPPED,,,,,"hop3: CAPEC-64, CAPEC-76, CAPEC-78, CAPEC-79, CAPEC-126 carry no ATT&CK taxonomy mapping; not in the CTID KEV mapping set"
+CVE-2021-44228,H19,NVD,CWE-917,,,mapped (alternative: CTID KEV>ATT&CK),T1190 T1486 T1496 T1505.003 T1608.001,impact initial-access persistence resource-development,T1190 T1486 T1496 T1505.003 T1608.001,,hop2: no CAPEC 3.9 attack pattern lists CWE-917 as related weakness
+CVE-2022-0847,H18,NVD,CWE-665,,CAPEC-26 CAPEC-29,UNMAPPED,,,,,"hop3: CAPEC-26, CAPEC-29 carry no ATT&CK taxonomy mapping; not in the CTID KEV mapping set"
+CVE-2022-22965,H23,NVD,CWE-94,,CAPEC-35 CAPEC-77 CAPEC-242,mapped (CVE>CWE>CAPEC>ATT&CK),T1027.006 T1027.009 T1564.009,stealth,T1059 T1190,0/3 techniques shared (parent level),
+CVE-2022-26134,H15,NVD,CWE-917,,,mapped (alternative: CTID KEV>ATT&CK),T1190,initial-access,T1190,,hop2: no CAPEC 3.9 attack pattern lists CWE-917 as related weakness

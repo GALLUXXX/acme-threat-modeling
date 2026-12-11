@@ -1,0 +1,337 @@
+{
+  "baseline (handout formulas, FIRST weights)": {
+    "paths": 2020,
+    "baseline_risk": 43.404,
+    "pruned": [
+      "M04",
+      "M08",
+      "M16",
+      "M18"
+    ],
+    "exact_30": {
+      "selection": [
+        "M01",
+        "M03",
+        "M07",
+        "M11",
+        "M15",
+        "M17"
+      ],
+      "cost": 47500,
+      "risk": 3.936
+    },
+    "exact_60": {
+      "selection": [
+        "M01",
+        "M03",
+        "M07",
+        "M11",
+        "M14",
+        "M15",
+        "M17"
+      ],
+      "cost": 92500,
+      "risk": 1.836
+    },
+    "recommended_plan": {
+      "selection": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M07",
+        "M09",
+        "M11",
+        "M14",
+        "M15",
+        "M16",
+        "M17"
+      ],
+      "cost": 119700,
+      "risk": 1.836,
+      "open_goals": [
+        "S2/G6"
+      ]
+    }
+  },
+  "impact weights of the handout example (H=1.5, L=0.59)": {
+    "paths": 2020,
+    "baseline_risk": 116.261,
+    "pruned": [
+      "M04",
+      "M08",
+      "M16",
+      "M18"
+    ],
+    "exact_30": {
+      "selection": [
+        "M01",
+        "M03",
+        "M07",
+        "M11",
+        "M15",
+        "M17"
+      ],
+      "cost": 47500,
+      "risk": 10.544
+    },
+    "exact_60": {
+      "selection": [
+        "M01",
+        "M03",
+        "M07",
+        "M11",
+        "M14",
+        "M15",
+        "M17"
+      ],
+      "cost": 92500,
+      "risk": 4.918
+    }
+  },
+  "MTAOmin = 0.5": {
+    "paths": 2020,
+    "baseline_risk": 19.598,
+    "pruned": [
+      "M04",
+      "M08",
+      "M16",
+      "M18"
+    ],
+    "exact_30": {
+      "selection": [
+        "M01",
+        "M03",
+        "M07",
+        "M11",
+        "M15",
+        "M17"
+      ],
+      "cost": 47500,
+      "risk": 1.836
+    },
+    "exact_60": {
+      "selection": [
+        "M01",
+        "M03",
+        "M07",
+        "M11",
+        "M14",
+        "M15",
+        "M17"
+      ],
+      "cost": 92500,
+      "risk": 0.889
+    }
+  },
+  "MTAOmin = 1.5": {
+    "paths": 2020,
+    "baseline_risk": 75.392,
+    "pruned": [
+      "M04",
+      "M08",
+      "M16",
+      "M18"
+    ],
+    "exact_30": {
+      "selection": [
+        "M01",
+        "M03",
+        "M07",
+        "M11",
+        "M15",
+        "M17"
+      ],
+      "cost": 47500,
+      "risk": 6.391
+    },
+    "exact_60": {
+      "selection": [
+        "M01",
+        "M03",
+        "M07",
+        "M11",
+        "M14",
+        "M15",
+        "M17"
+      ],
+      "cost": 92500,
+      "risk": 2.848
+    }
+  },
+  "credential reuse harder (trust steps AC:H)": {
+    "paths": 2020,
+    "baseline_risk": 40.838,
+    "pruned": [
+      "M04",
+      "M08",
+      "M16",
+      "M18"
+    ],
+    "exact_30": {
+      "selection": [
+        "M01",
+        "M03",
+        "M07",
+        "M11",
+        "M15",
+        "M17"
+      ],
+      "cost": 47500,
+      "risk": 3.936
+    },
+    "exact_60": {
+      "selection": [
+        "M01",
+        "M03",
+        "M07",
+        "M11",
+        "M14",
+        "M15",
+        "M17"
+      ],
+      "cost": 92500,
+      "risk": 1.836
+    }
+  },
+  "A1 relaxed: intra-zone traffic allowed": {
+    "paths": ">= 118 non-dominated (0.0s; exhaustive count not attempted)",
+    "baseline_risk": 44.838,
+    "pruned": "n/a",
+    "optimum_30_under_A1_relaxed": {
+      "selection": [
+        "M01",
+        "M03",
+        "M06",
+        "M07",
+        "M14",
+        "M15",
+        "M17"
+      ],
+      "cost": 67500,
+      "risk": 6.243,
+      "subsets": 38746
+    },
+    "optimum_60_under_A1_relaxed": {
+      "selection": [
+        "M01",
+        "M03",
+        "M07",
+        "M09",
+        "M11",
+        "M14",
+        "M15",
+        "M17"
+      ],
+      "cost": 107500,
+      "risk": 3.672,
+      "subsets": 124684
+    },
+    "recommended_plan": {
+      "selection": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M07",
+        "M09",
+        "M11",
+        "M14",
+        "M15",
+        "M16",
+        "M17"
+      ],
+      "cost": 119700,
+      "risk": 3.672,
+      "open_goals": [
+        "S2/G4",
+        "S2/G6"
+      ]
+    },
+    "recommended_plan_without_M09": {
+      "selection": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M07",
+        "M11",
+        "M14",
+        "M15",
+        "M16",
+        "M17"
+      ],
+      "cost": 104700,
+      "risk": 4.167,
+      "open_goals": [
+        "S2/G1",
+        "S2/G4",
+        "S2/G6"
+      ]
+    },
+    "exact_30": {
+      "selection": [
+        "M01",
+        "M03",
+        "M07",
+        "M11",
+        "M15",
+        "M17"
+      ],
+      "cost": 47500,
+      "risk": 8.882,
+      "note": "baseline plan re-evaluated under relaxed A1",
+      "open_goals": [
+        "S2/G1",
+        "S2/G4",
+        "S2/G6"
+      ]
+    },
+    "greedy_30": {
+      "selection": [
+        "M17",
+        "M07",
+        "M15",
+        "M14",
+        "M01",
+        "M03",
+        "M06"
+      ],
+      "cost": 67500,
+      "risk": 6.243
+    },
+    "exact_60": {
+      "selection": [
+        "M01",
+        "M03",
+        "M07",
+        "M11",
+        "M14",
+        "M15",
+        "M17"
+      ],
+      "cost": 92500,
+      "risk": 4.167,
+      "note": "baseline plan re-evaluated under relaxed A1",
+      "open_goals": [
+        "S2/G1",
+        "S2/G4",
+        "S2/G6"
+      ]
+    },
+    "greedy_60": {
+      "selection": [
+        "M17",
+        "M07",
+        "M15",
+        "M14",
+        "M01",
+        "M03",
+        "M11",
+        "M09"
+      ],
+      "cost": 107500,
+      "risk": 3.672
+    }
+  }
+}
