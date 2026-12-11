@@ -1,0 +1,16 @@
+digraph AG {
+ graph [rankdir=LR, fontname="Helvetica", splines=true, nodesep=0.15, ranksep=0.7, labelloc=t, fontsize=18, label="Attack graph (privilege-state multigraph) - top 1 paths highlighted\n#1 S2/G6 risk=1.84 MTAO=8.46"];
+ node [shape=box, style="rounded,filled", fillcolor=white, fontname="Helvetica", fontsize=9];
+ edge [fontname="Helvetica", fontsize=7, color="#b3b6b7"];
+ n0 [label="ATTACKER\n(internet, S1)", fillcolor="#f5b7b1", penwidth=1];
+ n1 [label="H03 mail-gw\nuser", fillcolor="white", penwidth=1];
+ n2 [label="H05 ftp-partners\nuser", fillcolor="white", penwidth=1];
+ n3 [label="H10 ws-hr\nuser", fillcolor="#fadbd8", penwidth=1];
+ n4 [label="H14 fileserver\nuser", fillcolor="white", penwidth=1];
+ n5 [label="H19 log-server\nroot", fillcolor="#f9e79f", penwidth=2];
+ n0 -> n1 [label="CVE-2021-26855@H03", style=solid];
+ n0 -> n2 [label="CVE-2011-2523@H05", style=solid];
+ n3 -> n1 [label="CVE-2021-26855@H03", style=solid];
+ n3 -> n4 [label="CVE-2017-7494@H14\n#1", color="#c0392b", fontcolor="#c0392b", penwidth=3.2];
+ n4 -> n5 [label="CVE-2021-44228@H19\n#1", color="#c0392b", fontcolor="#c0392b", penwidth=3.2];
+}

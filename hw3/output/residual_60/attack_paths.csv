@@ -1,0 +1,2 @@
+rank,scenario,goal,length,non_dominated,mtao,likelihood,impact,risk,steps,path
+1,S2,G6,2,True,8.459,1.0928,1.68,1.8359,CVE-2017-7494@H14;CVE-2021-44228@H19,H10=user --CVE-2017-7494@H14(1/λ=4.23)--> H14=user --CVE-2021-44228@H19(1/λ=4.23)--> H19=root
