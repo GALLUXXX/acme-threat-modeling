@@ -17,7 +17,7 @@ from reportlab.platypus import (Image, KeepTogether, PageBreak, Paragraph, Simpl
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 import argparse as _ap
 _args = _ap.ArgumentParser(description="Build output/HW3_report.pdf")
-_args.add_argument("--repo", default="https://github.com/[USER]/[REPO]", help="URL of the group's GitHub repository")
+_args.add_argument("--repo", default="https://github.com/GALLUXXX/acme-threat-modeling", help="URL of the group's GitHub repository")
 REPO_URL = _args.parse_args().repo
 OUT = os.path.join(ROOT, "output")
 F = "/usr/share/fonts/truetype/dejavu/"
@@ -165,7 +165,7 @@ table([["Item", "Value"],
        ["Input", "network.json v1.0 (27 hosts, 22 CVEs, 18 mitigations, €246,700) and the documented variant "
                  "network_v1.1.json (assumptions A1–A6, goals G4–G6)"],
        ["Reference", "Security Governance handout AY 2026/27 (chapters A7, A8, B3) and the HW3 slides"],
-       ["Date", "10 December 2026"]], [3.0, 13.0])
+       ["Date", "11 December 2026"]], [3.0, 13.0])
 
 # ------------------------------------------------------------------ 1 roles
 story.append(PageBreak())
