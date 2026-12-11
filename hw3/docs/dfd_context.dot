@@ -1,0 +1,30 @@
+// Context-level DFD of ACME Retail Ltd - written BY HAND (handout A7.4.7, step 2).
+// One statement per line; every flow is directed and carries one type of data (Rules 2-3).
+digraph DFDctx {
+  graph [rankdir=LR, fontname="Helvetica", nodesep=0.5, ranksep=1.6, labelloc=t, fontsize=16,
+         label="ACME Retail Ltd - context-level DFD (hand-drawn): one composite process, external entities around it"];
+  node [fontname="Helvetica", fontsize=11];
+  edge [fontname="Helvetica", fontsize=9];
+  subgraph cluster_ext { label="Internet (untrusted)"; style="dashed"; color="#c0392b"; penwidth=2; fontcolor="#c0392b";
+    customer [shape=box, label="Customer"];
+    partner [shape=box, label="Business partner"];
+    employee [shape=box, label="Remote employee"];
+    mailer [shape=box, label="External mail / DNS client"];
+  }
+  subgraph cluster_sys { label="ACME trust boundary"; style="dashed"; color="#c0392b"; penwidth=2; fontcolor="#c0392b";
+    S [shape=doublecircle, label="0\nRun ACME\nretail business"];
+  }
+  customer -> S [label="orders"];
+  S -> customer [label="catalogue"];
+  S -> customer [label="order confirmations"];
+  partner -> S [label="partner files"];
+  S -> partner [label="partner files"];
+  employee -> S [label="VPN credentials"];
+  S -> employee [label="VPN session"];
+  employee -> S [label="intranet requests"];
+  S -> employee [label="intranet pages"];
+  mailer -> S [label="inbound mail"];
+  S -> mailer [label="outbound mail"];
+  mailer -> S [label="DNS queries"];
+  S -> mailer [label="DNS answers"];
+}

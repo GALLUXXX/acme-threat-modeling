@@ -1,0 +1,76 @@
+// Level-0 DFD of ACME Retail Ltd - written BY HAND (not generated).
+// Processes are named verb + object and numbered 1-8; Level-1 process x.y decomposes process x.
+// One statement per line; every flow is directed and carries one type of data (Rules 2-3).
+digraph DFD0 {
+  graph [rankdir=LR, fontname="Helvetica", nodesep=0.35, ranksep=1.1, labelloc=t, fontsize=18,
+         label="ACME Retail Ltd - Level-0 DFD (hand-drawn)\ncircle = process (verb + object), two parallel lines = data store, rectangle = external entity, dashed red = trust boundary"];
+  node [fontname="Helvetica", fontsize=11];
+  edge [fontname="Helvetica", fontsize=8];
+  subgraph cluster_ext { label="TB0: Internet (untrusted)"; style="dashed,filled"; color="#c0392b"; penwidth=2; fillcolor="#fdecea"; fontcolor="#c0392b";
+    customer [shape=box, label="Customer"];
+    partner [shape=box, label="Business partner"];
+    employee [shape=box, label="Remote employee"];
+    mailer [shape=box, label="External mail / DNS client"];
+  }
+  subgraph cluster_dmz { label="TB1: DMZ (untrusted, internet-facing)"; style="dashed,filled"; color="#c0392b"; penwidth=2; fillcolor="#fff4e0"; fontcolor="#c0392b";
+    P1 [shape=circle, label="1\nSell products\nonline\n(H01)"];
+    P2 [shape=circle, label="2\nExchange mail,\nnames and files\n(H02 H03 H05 H06)"];
+    P3 [shape=circle, label="3\nAuthenticate\nremote users\n(H04)"];
+  }
+  subgraph cluster_int { label="TB2: Internal trusted zones (corp-lan, server-lan, dev-lan, mgmt)"; style="dashed,filled"; color="#c0392b"; penwidth=2; fillcolor="#eaf3fb"; fontcolor="#c0392b";
+    P4 [shape=circle, label="4\nProcess\norders\n(H17)"];
+    P5 [shape=circle, label="5\nManage identities\nand office work\n(H07-H15)"];
+    P6 [shape=circle, label="6\nBuild and deploy\nsoftware\n(H16 H23-H25)"];
+    P7 [shape=circle, label="7\nOperate, log and\nback up IT\n(H18 H19 H26 H27)"];
+    D4 [shape=none, label=<<TABLE BORDER="0" CELLBORDER="2" CELLPADDING="5" CELLSPACING="0"><TR><TD SIDES="TB">D4 Directory data (AD, password hashes)</TD></TR></TABLE>>];
+    D5 [shape=none, label=<<TABLE BORDER="0" CELLBORDER="2" CELLPADDING="5" CELLSPACING="0"><TR><TD SIDES="TB">D5 Database backups</TD></TR></TABLE>>];
+    D6 [shape=none, label=<<TABLE BORDER="0" CELLBORDER="2" CELLPADDING="5" CELLSPACING="0"><TR><TD SIDES="TB">D6 Source code and deploy keys</TD></TR></TABLE>>];
+    D7 [shape=none, label=<<TABLE BORDER="0" CELLBORDER="2" CELLPADDING="5" CELLSPACING="0"><TR><TD SIDES="TB">D7 Audit logs</TD></TR></TABLE>>];
+  }
+  subgraph cluster_db { label="TB3: db-zone (trusted, most sensitive)"; style="dashed,filled"; color="#c0392b"; penwidth=2; fillcolor="#fbeef3"; fontcolor="#c0392b";
+    P8 [shape=circle, label="8\nServe database\nqueries\n(H20-H22)"];
+    D1 [shape=none, label=<<TABLE BORDER="0" CELLBORDER="2" CELLPADDING="5" CELLSPACING="0"><TR><TD SIDES="TB">D1 Customer records (PII, payment tokens)</TD></TR></TABLE>>];
+    D2 [shape=none, label=<<TABLE BORDER="0" CELLBORDER="2" CELLPADDING="5" CELLSPACING="0"><TR><TD SIDES="TB">D2 Finance records (ledger, payroll)</TD></TR></TABLE>>];
+    D3 [shape=none, label=<<TABLE BORDER="0" CELLBORDER="2" CELLPADDING="5" CELLSPACING="0"><TR><TD SIDES="TB">D3 HR records</TD></TR></TABLE>>];
+  }
+  customer -> P1 [label="orders"];
+  P1 -> customer [label="catalogue"];
+  P1 -> customer [label="order confirmations"];
+  partner -> P2 [label="partner files"];
+  P2 -> partner [label="partner files"];
+  mailer -> P2 [label="inbound mail"];
+  P2 -> mailer [label="outbound mail"];
+  mailer -> P2 [label="DNS queries"];
+  P2 -> mailer [label="DNS answers"];
+  employee -> P2 [label="intranet requests"];
+  P2 -> employee [label="intranet pages"];
+  employee -> P3 [label="VPN credentials"];
+  P3 -> employee [label="VPN session"];
+  P3 -> P5 [label="remote user sessions"];
+  P2 -> P5 [label="authentication requests"];
+  P5 -> P2 [label="authentication results"];
+  P2 -> P5 [label="intranet requests"];
+  P5 -> P2 [label="intranet pages"];
+  P5 -> D4 [label="directory updates"];
+  D4 -> P5 [label="directory data"];
+  P1 -> P4 [label="order requests"];
+  P1 -> P8 [label="customer queries (direct SQL)", color="#c0392b", fontcolor="#c0392b"];
+  P4 -> P8 [label="customer records"];
+  P4 -> P8 [label="invoices"];
+  P8 -> D1 [label="customer records"];
+  D1 -> P8 [label="customer records"];
+  P8 -> D2 [label="finance records"];
+  D2 -> P8 [label="finance records"];
+  P8 -> D3 [label="HR records"];
+  D3 -> P8 [label="HR records"];
+  P6 -> D6 [label="source code"];
+  D6 -> P6 [label="source code"];
+  P6 -> P4 [label="deployments"];
+  P7 -> P8 [label="backup sessions"];
+  P7 -> D5 [label="database backups"];
+  D5 -> P7 [label="database backups"];
+  P4 -> P7 [label="audit logs"];
+  P5 -> P7 [label="audit logs"];
+  P7 -> D7 [label="audit logs"];
+  D7 -> P7 [label="audit logs"];
+}

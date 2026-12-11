@@ -1,0 +1,1775 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d19" for="edge" attr.name="grants" attr.type="string"/>
+<key id="d18" for="edge" attr.name="type" attr.type="string"/>
+<key id="d17" for="edge" attr.name="via" attr.type="string"/>
+<key id="d16" for="edge" attr.name="port" attr.type="long"/>
+<key id="d15" for="edge" attr.name="data" attr.type="string"/>
+<key id="d14" for="edge" attr.name="protocol" attr.type="string"/>
+<key id="d13" for="edge" attr.name="id" attr.type="string"/>
+<key id="d12" for="edge" attr.name="kind" attr.type="string"/>
+<key id="d11" for="node" attr.name="asset" attr.type="string"/>
+<key id="d10" for="node" attr.name="port" attr.type="long"/>
+<key id="d9" for="node" attr.name="version" attr.type="string"/>
+<key id="d8" for="node" attr.name="product" attr.type="string"/>
+<key id="d7" for="node" attr.name="criticality" attr.type="long"/>
+<key id="d6" for="node" attr.name="role" attr.type="string"/>
+<key id="d5" for="node" attr.name="os" attr.type="string"/>
+<key id="d4" for="node" attr.name="zone" attr.type="string"/>
+<key id="d3" for="node" attr.name="name" attr.type="string"/>
+<key id="d2" for="node" attr.name="trusted" attr.type="boolean"/>
+<key id="d1" for="node" attr.name="kind" attr.type="string"/>
+<key id="d0" for="graph" attr.name="name" attr.type="string"/>
+<graph edgedefault="directed"><data key="d0">ACME Retail Ltd - hw network</data>
+<node id="zone:internet">
+  <data key="d1">zone</data>
+  <data key="d2">False</data>
+</node>
+<node id="zone:dmz">
+  <data key="d1">zone</data>
+  <data key="d2">False</data>
+</node>
+<node id="zone:corp-lan">
+  <data key="d1">zone</data>
+  <data key="d2">True</data>
+</node>
+<node id="zone:server-lan">
+  <data key="d1">zone</data>
+  <data key="d2">True</data>
+</node>
+<node id="zone:dev-lan">
+  <data key="d1">zone</data>
+  <data key="d2">True</data>
+</node>
+<node id="zone:db-zone">
+  <data key="d1">zone</data>
+  <data key="d2">True</data>
+</node>
+<node id="zone:mgmt">
+  <data key="d1">zone</data>
+  <data key="d2">True</data>
+</node>
+<node id="H01">
+  <data key="d1">host</data>
+  <data key="d3">web-shop</data>
+  <data key="d4">dmz</data>
+  <data key="d5">Ubuntu 20.04</data>
+  <data key="d6">Public e-commerce front end</data>
+  <data key="d7">4</data>
+</node>
+<node id="H01:http">
+  <data key="d1">service</data>
+  <data key="d8">Apache httpd</data>
+  <data key="d9">2.4.49</data>
+  <data key="d10">80</data>
+</node>
+<node id="H01:https">
+  <data key="d1">service</data>
+  <data key="d8">Apache httpd</data>
+  <data key="d9">2.4.49</data>
+  <data key="d10">443</data>
+</node>
+<node id="H01:catalogue">
+  <data key="d1">data_store</data>
+  <data key="d11">catalogue</data>
+</node>
+<node id="H01:orders-cache">
+  <data key="d1">data_store</data>
+  <data key="d11">orders-cache</data>
+</node>
+<node id="H02">
+  <data key="d1">host</data>
+  <data key="d3">dns</data>
+  <data key="d4">dmz</data>
+  <data key="d5">Debian 11</data>
+  <data key="d6">Public DNS</data>
+  <data key="d7">2</data>
+</node>
+<node id="H02:dns">
+  <data key="d1">service</data>
+  <data key="d8">BIND</data>
+  <data key="d9">9.16.1</data>
+  <data key="d10">53</data>
+</node>
+<node id="H02:zone-files">
+  <data key="d1">data_store</data>
+  <data key="d11">zone-files</data>
+</node>
+<node id="H03">
+  <data key="d1">host</data>
+  <data key="d3">mail-gw</data>
+  <data key="d4">dmz</data>
+  <data key="d5">Windows Server 2016</data>
+  <data key="d6">Mail gateway</data>
+  <data key="d7">3</data>
+</node>
+<node id="H03:smtp">
+  <data key="d1">service</data>
+  <data key="d8">Microsoft Exchange Server</data>
+  <data key="d9">2016 CU18</data>
+  <data key="d10">25</data>
+</node>
+<node id="H03:https">
+  <data key="d1">service</data>
+  <data key="d8">Microsoft Exchange Server</data>
+  <data key="d9">2016 CU18</data>
+  <data key="d10">443</data>
+</node>
+<node id="H03:mailboxes">
+  <data key="d1">data_store</data>
+  <data key="d11">mailboxes</data>
+</node>
+<node id="H04">
+  <data key="d1">host</data>
+  <data key="d3">vpn-gw</data>
+  <data key="d4">dmz</data>
+  <data key="d5">Pulse Secure appliance</data>
+  <data key="d6">Remote-access VPN</data>
+  <data key="d7">4</data>
+</node>
+<node id="H04:https">
+  <data key="d1">service</data>
+  <data key="d8">Pulse Connect Secure</data>
+  <data key="d9">9.0R3</data>
+  <data key="d10">443</data>
+</node>
+<node id="H04:vpn-credentials">
+  <data key="d1">data_store</data>
+  <data key="d11">vpn-credentials</data>
+</node>
+<node id="H05">
+  <data key="d1">host</data>
+  <data key="d3">ftp-partners</data>
+  <data key="d4">dmz</data>
+  <data key="d5">Ubuntu 18.04</data>
+  <data key="d6">Partner file exchange</data>
+  <data key="d7">1</data>
+</node>
+<node id="H05:ftp">
+  <data key="d1">service</data>
+  <data key="d8">vsftpd</data>
+  <data key="d9">2.3.4</data>
+  <data key="d10">21</data>
+</node>
+<node id="H05:partner-files">
+  <data key="d1">data_store</data>
+  <data key="d11">partner-files</data>
+</node>
+<node id="H06">
+  <data key="d1">host</data>
+  <data key="d3">reverse-proxy</data>
+  <data key="d4">dmz</data>
+  <data key="d5">Debian 11</data>
+  <data key="d6">Reverse proxy for intranet apps</data>
+  <data key="d7">2</data>
+</node>
+<node id="H06:http">
+  <data key="d1">service</data>
+  <data key="d8">nginx</data>
+  <data key="d9">1.22.1</data>
+  <data key="d10">80</data>
+</node>
+<node id="H07">
+  <data key="d1">host</data>
+  <data key="d3">ws-reception</data>
+  <data key="d4">corp-lan</data>
+  <data key="d5">Windows 7</data>
+  <data key="d6">Corporate endpoint</data>
+  <data key="d7">1</data>
+</node>
+<node id="H07:smb">
+  <data key="d1">service</data>
+  <data key="d8">SMBv1</data>
+  <data key="d9">1.0</data>
+  <data key="d10">445</data>
+</node>
+<node id="H07:user-files">
+  <data key="d1">data_store</data>
+  <data key="d11">user-files</data>
+</node>
+<node id="H08">
+  <data key="d1">host</data>
+  <data key="d3">ws-finance</data>
+  <data key="d4">corp-lan</data>
+  <data key="d5">Windows 7</data>
+  <data key="d6">Corporate endpoint</data>
+  <data key="d7">3</data>
+</node>
+<node id="H08:rdp">
+  <data key="d1">service</data>
+  <data key="d8">Microsoft RDP</data>
+  <data key="d9">6.1</data>
+  <data key="d10">3389</data>
+</node>
+<node id="H08:user-files">
+  <data key="d1">data_store</data>
+  <data key="d11">user-files</data>
+</node>
+<node id="H09">
+  <data key="d1">host</data>
+  <data key="d3">ws-engineer</data>
+  <data key="d4">corp-lan</data>
+  <data key="d5">Ubuntu 20.04</data>
+  <data key="d6">Corporate endpoint</data>
+  <data key="d7">1</data>
+</node>
+<node id="H09:polkit">
+  <data key="d1">service</data>
+  <data key="d8">polkit</data>
+  <data key="d9">0.105</data>
+  <data key="d10">0</data>
+</node>
+<node id="H09:user-files">
+  <data key="d1">data_store</data>
+  <data key="d11">user-files</data>
+</node>
+<node id="H10">
+  <data key="d1">host</data>
+  <data key="d3">ws-hr</data>
+  <data key="d4">corp-lan</data>
+  <data key="d5">Windows 10 1909</data>
+  <data key="d6">Corporate endpoint</data>
+  <data key="d7">3</data>
+</node>
+<node id="H10:spooler">
+  <data key="d1">service</data>
+  <data key="d8">Print Spooler</data>
+  <data key="d9">10.0.18363</data>
+  <data key="d10">445</data>
+</node>
+<node id="H10:user-files">
+  <data key="d1">data_store</data>
+  <data key="d11">user-files</data>
+</node>
+<node id="H11">
+  <data key="d1">host</data>
+  <data key="d3">ws-admin</data>
+  <data key="d4">corp-lan</data>
+  <data key="d5">Ubuntu 20.04</data>
+  <data key="d6">Corporate endpoint</data>
+  <data key="d7">4</data>
+</node>
+<node id="H11:sudo">
+  <data key="d1">service</data>
+  <data key="d8">sudo</data>
+  <data key="d9">1.8.31</data>
+  <data key="d10">0</data>
+</node>
+<node id="H11:ssh">
+  <data key="d1">service</data>
+  <data key="d8">OpenSSH</data>
+  <data key="d9">8.2p1</data>
+  <data key="d10">22</data>
+</node>
+<node id="H11:user-files">
+  <data key="d1">data_store</data>
+  <data key="d11">user-files</data>
+</node>
+<node id="H11:domain-admin-credentials-cached">
+  <data key="d1">data_store</data>
+  <data key="d11">domain-admin-credentials-cached</data>
+</node>
+<node id="H12">
+  <data key="d1">host</data>
+  <data key="d3">printer-floor2</data>
+  <data key="d4">corp-lan</data>
+  <data key="d5">Embedded</data>
+  <data key="d6">Corporate endpoint</data>
+  <data key="d7">1</data>
+</node>
+<node id="H12:http">
+  <data key="d1">service</data>
+  <data key="d8">Embedded web UI</data>
+  <data key="d9">1.0</data>
+  <data key="d10">80</data>
+</node>
+<node id="H12:user-files">
+  <data key="d1">data_store</data>
+  <data key="d11">user-files</data>
+</node>
+<node id="H13">
+  <data key="d1">host</data>
+  <data key="d3">dc01</data>
+  <data key="d4">server-lan</data>
+  <data key="d5">Windows Server 2016</data>
+  <data key="d6">Domain controller</data>
+  <data key="d7">5</data>
+</node>
+<node id="H13:ldap">
+  <data key="d1">service</data>
+  <data key="d8">Active Directory</data>
+  <data key="d9">2016</data>
+  <data key="d10">389</data>
+</node>
+<node id="H13:smb">
+  <data key="d1">service</data>
+  <data key="d8">Active Directory</data>
+  <data key="d9">2016</data>
+  <data key="d10">445</data>
+</node>
+<node id="H13:netlogon">
+  <data key="d1">service</data>
+  <data key="d8">Netlogon</data>
+  <data key="d9">2016</data>
+  <data key="d10">445</data>
+</node>
+<node id="H13:ad-database">
+  <data key="d1">data_store</data>
+  <data key="d11">ad-database</data>
+</node>
+<node id="H13:password-hashes">
+  <data key="d1">data_store</data>
+  <data key="d11">password-hashes</data>
+</node>
+<node id="H14">
+  <data key="d1">host</data>
+  <data key="d3">fileserver</data>
+  <data key="d4">server-lan</data>
+  <data key="d5">Ubuntu 16.04</data>
+  <data key="d6">File server</data>
+  <data key="d7">3</data>
+</node>
+<node id="H14:smb">
+  <data key="d1">service</data>
+  <data key="d8">Samba</data>
+  <data key="d9">4.5.9</data>
+  <data key="d10">445</data>
+</node>
+<node id="H14:shared-documents">
+  <data key="d1">data_store</data>
+  <data key="d11">shared-documents</data>
+</node>
+<node id="H15">
+  <data key="d1">host</data>
+  <data key="d3">wiki</data>
+  <data key="d4">server-lan</data>
+  <data key="d5">Ubuntu 20.04</data>
+  <data key="d6">Intranet wiki</data>
+  <data key="d7">2</data>
+</node>
+<node id="H15:http">
+  <data key="d1">service</data>
+  <data key="d8">Atlassian Confluence</data>
+  <data key="d9">7.18.0</data>
+  <data key="d10">8090</data>
+</node>
+<node id="H15:internal-docs">
+  <data key="d1">data_store</data>
+  <data key="d11">internal-docs</data>
+</node>
+<node id="H16">
+  <data key="d1">host</data>
+  <data key="d3">gitlab</data>
+  <data key="d4">server-lan</data>
+  <data key="d5">Ubuntu 20.04</data>
+  <data key="d6">Source code and CI</data>
+  <data key="d7">4</data>
+</node>
+<node id="H16:https">
+  <data key="d1">service</data>
+  <data key="d8">GitLab CE</data>
+  <data key="d9">13.9.3</data>
+  <data key="d10">443</data>
+</node>
+<node id="H16:ssh">
+  <data key="d1">service</data>
+  <data key="d8">OpenSSH</data>
+  <data key="d9">8.2p1</data>
+  <data key="d10">22</data>
+</node>
+<node id="H16:source-code">
+  <data key="d1">data_store</data>
+  <data key="d11">source-code</data>
+</node>
+<node id="H16:deploy-keys">
+  <data key="d1">data_store</data>
+  <data key="d11">deploy-keys</data>
+</node>
+<node id="H17">
+  <data key="d1">host</data>
+  <data key="d3">app-server</data>
+  <data key="d4">server-lan</data>
+  <data key="d5">Ubuntu 18.04</data>
+  <data key="d6">Business application backend</data>
+  <data key="d7">4</data>
+</node>
+<node id="H17:http">
+  <data key="d1">service</data>
+  <data key="d8">Apache Struts</data>
+  <data key="d9">2.3.31</data>
+  <data key="d10">8080</data>
+</node>
+<node id="H17:session-data">
+  <data key="d1">data_store</data>
+  <data key="d11">session-data</data>
+</node>
+<node id="H17:db-credentials">
+  <data key="d1">data_store</data>
+  <data key="d11">db-credentials</data>
+</node>
+<node id="H18">
+  <data key="d1">host</data>
+  <data key="d3">backup</data>
+  <data key="d4">server-lan</data>
+  <data key="d5">Ubuntu 20.04 (kernel 5.10.0)</data>
+  <data key="d6">Backup server</data>
+  <data key="d7">4</data>
+</node>
+<node id="H18:ssh">
+  <data key="d1">service</data>
+  <data key="d8">OpenSSH</data>
+  <data key="d9">8.2p1</data>
+  <data key="d10">22</data>
+</node>
+<node id="H18:kernel">
+  <data key="d1">service</data>
+  <data key="d8">Linux kernel</data>
+  <data key="d9">5.10.0</data>
+  <data key="d10">0</data>
+</node>
+<node id="H18:db-backups">
+  <data key="d1">data_store</data>
+  <data key="d11">db-backups</data>
+</node>
+<node id="H19">
+  <data key="d1">host</data>
+  <data key="d3">log-server</data>
+  <data key="d4">server-lan</data>
+  <data key="d5">Ubuntu 20.04</data>
+  <data key="d6">Central logging</data>
+  <data key="d7">3</data>
+</node>
+<node id="H19:logstash">
+  <data key="d1">service</data>
+  <data key="d8">Apache Log4j2 (Logstash)</data>
+  <data key="d9">2.14.1</data>
+  <data key="d10">5044</data>
+</node>
+<node id="H19:audit-logs">
+  <data key="d1">data_store</data>
+  <data key="d11">audit-logs</data>
+</node>
+<node id="H20">
+  <data key="d1">host</data>
+  <data key="d3">db-customers</data>
+  <data key="d4">db-zone</data>
+  <data key="d5">Ubuntu 14.04 (kernel 3.13)</data>
+  <data key="d6">Customer database</data>
+  <data key="d7">5</data>
+</node>
+<node id="H20:mysql">
+  <data key="d1">service</data>
+  <data key="d8">MySQL</data>
+  <data key="d9">5.5.22</data>
+  <data key="d10">3306</data>
+</node>
+<node id="H20:kernel">
+  <data key="d1">service</data>
+  <data key="d8">Linux kernel</data>
+  <data key="d9">3.13</data>
+  <data key="d10">0</data>
+</node>
+<node id="H20:customer-pii">
+  <data key="d1">data_store</data>
+  <data key="d11">customer-pii</data>
+</node>
+<node id="H20:payment-tokens">
+  <data key="d1">data_store</data>
+  <data key="d11">payment-tokens</data>
+</node>
+<node id="H21">
+  <data key="d1">host</data>
+  <data key="d3">db-finance</data>
+  <data key="d4">db-zone</data>
+  <data key="d5">Ubuntu 20.04</data>
+  <data key="d6">Finance database</data>
+  <data key="d7">5</data>
+</node>
+<node id="H21:postgres">
+  <data key="d1">service</data>
+  <data key="d8">PostgreSQL</data>
+  <data key="d9">12.9</data>
+  <data key="d10">5432</data>
+</node>
+<node id="H21:polkit">
+  <data key="d1">service</data>
+  <data key="d8">polkit</data>
+  <data key="d9">0.105</data>
+  <data key="d10">0</data>
+</node>
+<node id="H21:ledger">
+  <data key="d1">data_store</data>
+  <data key="d11">ledger</data>
+</node>
+<node id="H21:payroll">
+  <data key="d1">data_store</data>
+  <data key="d11">payroll</data>
+</node>
+<node id="H22">
+  <data key="d1">host</data>
+  <data key="d3">db-hr</data>
+  <data key="d4">db-zone</data>
+  <data key="d5">Debian 12</data>
+  <data key="d6">HR database (fully patched)</data>
+  <data key="d7">3</data>
+</node>
+<node id="H22:postgres">
+  <data key="d1">service</data>
+  <data key="d8">PostgreSQL</data>
+  <data key="d9">15.4</data>
+  <data key="d10">5432</data>
+</node>
+<node id="H22:hr-records">
+  <data key="d1">data_store</data>
+  <data key="d11">hr-records</data>
+</node>
+<node id="H23">
+  <data key="d1">host</data>
+  <data key="d3">dev-ws1</data>
+  <data key="d4">dev-lan</data>
+  <data key="d5">Ubuntu 22.04</data>
+  <data key="d6">Developer workstation</data>
+  <data key="d7">2</data>
+</node>
+<node id="H23:http">
+  <data key="d1">service</data>
+  <data key="d8">Spring Framework on Tomcat</data>
+  <data key="d9">5.3.17</data>
+  <data key="d10">8080</data>
+</node>
+<node id="H23:source-checkouts">
+  <data key="d1">data_store</data>
+  <data key="d11">source-checkouts</data>
+</node>
+<node id="H24">
+  <data key="d1">host</data>
+  <data key="d3">test-cms</data>
+  <data key="d4">dev-lan</data>
+  <data key="d5">Ubuntu 18.04</data>
+  <data key="d6">Test CMS</data>
+  <data key="d7">2</data>
+</node>
+<node id="H24:http">
+  <data key="d1">service</data>
+  <data key="d8">Drupal</data>
+  <data key="d9">8.4.5</data>
+  <data key="d10">80</data>
+</node>
+<node id="H24:test-data">
+  <data key="d1">data_store</data>
+  <data key="d11">test-data</data>
+</node>
+<node id="H25">
+  <data key="d1">host</data>
+  <data key="d3">ci-runner</data>
+  <data key="d4">dev-lan</data>
+  <data key="d5">Ubuntu 20.04</data>
+  <data key="d6">CI runner</data>
+  <data key="d7">3</data>
+</node>
+<node id="H25:sudo">
+  <data key="d1">service</data>
+  <data key="d8">sudo</data>
+  <data key="d9">1.8.31</data>
+  <data key="d10">0</data>
+</node>
+<node id="H25:ssh">
+  <data key="d1">service</data>
+  <data key="d8">OpenSSH</data>
+  <data key="d9">8.2p1</data>
+  <data key="d10">22</data>
+</node>
+<node id="H25:deploy-keys">
+  <data key="d1">data_store</data>
+  <data key="d11">deploy-keys</data>
+</node>
+<node id="H26">
+  <data key="d1">host</data>
+  <data key="d3">jump-host</data>
+  <data key="d4">mgmt</data>
+  <data key="d5">Ubuntu 18.04</data>
+  <data key="d6">Administrative jump host</data>
+  <data key="d7">4</data>
+</node>
+<node id="H26:ssh">
+  <data key="d1">service</data>
+  <data key="d8">OpenSSH</data>
+  <data key="d9">7.7</data>
+  <data key="d10">22</data>
+</node>
+<node id="H26:ssh-keys">
+  <data key="d1">data_store</data>
+  <data key="d11">ssh-keys</data>
+</node>
+<node id="H27">
+  <data key="d1">host</data>
+  <data key="d3">monitoring</data>
+  <data key="d4">mgmt</data>
+  <data key="d5">Ubuntu 20.04</data>
+  <data key="d6">Monitoring</data>
+  <data key="d7">2</data>
+</node>
+<node id="H27:http">
+  <data key="d1">service</data>
+  <data key="d8">Grafana</data>
+  <data key="d9">8.3.0</data>
+  <data key="d10">3000</data>
+</node>
+<node id="H27:dashboards">
+  <data key="d1">data_store</data>
+  <data key="d11">dashboards</data>
+</node>
+<node id="ext-customer">
+  <data key="d1">external_entity</data>
+</node>
+<node id="ext-partner">
+  <data key="d1">external_entity</data>
+</node>
+<node id="ext-employee">
+  <data key="d1">external_entity</data>
+</node>
+<node id="internet"/>
+<edge source="zone:dmz" target="H01" id="0">
+  <data key="d12">contains</data>
+</edge>
+<edge source="zone:dmz" target="H02" id="0">
+  <data key="d12">contains</data>
+</edge>
+<edge source="zone:dmz" target="H03" id="0">
+  <data key="d12">contains</data>
+</edge>
+<edge source="zone:dmz" target="H04" id="0">
+  <data key="d12">contains</data>
+</edge>
+<edge source="zone:dmz" target="H05" id="0">
+  <data key="d12">contains</data>
+</edge>
+<edge source="zone:dmz" target="H06" id="0">
+  <data key="d12">contains</data>
+</edge>
+<edge source="zone:corp-lan" target="H07" id="0">
+  <data key="d12">contains</data>
+</edge>
+<edge source="zone:corp-lan" target="H08" id="0">
+  <data key="d12">contains</data>
+</edge>
+<edge source="zone:corp-lan" target="H09" id="0">
+  <data key="d12">contains</data>
+</edge>
+<edge source="zone:corp-lan" target="H10" id="0">
+  <data key="d12">contains</data>
+</edge>
+<edge source="zone:corp-lan" target="H11" id="0">
+  <data key="d12">contains</data>
+</edge>
+<edge source="zone:corp-lan" target="H12" id="0">
+  <data key="d12">contains</data>
+</edge>
+<edge source="zone:server-lan" target="H13" id="0">
+  <data key="d12">contains</data>
+</edge>
+<edge source="zone:server-lan" target="H14" id="0">
+  <data key="d12">contains</data>
+</edge>
+<edge source="zone:server-lan" target="H15" id="0">
+  <data key="d12">contains</data>
+</edge>
+<edge source="zone:server-lan" target="H16" id="0">
+  <data key="d12">contains</data>
+</edge>
+<edge source="zone:server-lan" target="H17" id="0">
+  <data key="d12">contains</data>
+</edge>
+<edge source="zone:server-lan" target="H18" id="0">
+  <data key="d12">contains</data>
+</edge>
+<edge source="zone:server-lan" target="H19" id="0">
+  <data key="d12">contains</data>
+</edge>
+<edge source="zone:dev-lan" target="H23" id="0">
+  <data key="d12">contains</data>
+</edge>
+<edge source="zone:dev-lan" target="H24" id="0">
+  <data key="d12">contains</data>
+</edge>
+<edge source="zone:dev-lan" target="H25" id="0">
+  <data key="d12">contains</data>
+</edge>
+<edge source="zone:db-zone" target="H20" id="0">
+  <data key="d12">contains</data>
+</edge>
+<edge source="zone:db-zone" target="H21" id="0">
+  <data key="d12">contains</data>
+</edge>
+<edge source="zone:db-zone" target="H22" id="0">
+  <data key="d12">contains</data>
+</edge>
+<edge source="zone:mgmt" target="H26" id="0">
+  <data key="d12">contains</data>
+</edge>
+<edge source="zone:mgmt" target="H27" id="0">
+  <data key="d12">contains</data>
+</edge>
+<edge source="H01" target="H01:http" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H01" target="H01:https" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H01" target="H01:catalogue" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H01" target="H01:orders-cache" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H01" target="H17" id="0">
+  <data key="d12">data_flow</data>
+  <data key="d13">F2</data>
+  <data key="d14">HTTP</data>
+  <data key="d15">order-requests</data>
+</edge>
+<edge source="H01" target="H17" id="1">
+  <data key="d12">reach</data>
+  <data key="d16">8080</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H01" target="H20" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">3306</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H02" target="H02:dns" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H02" target="H02:zone-files" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H03" target="H03:smtp" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H03" target="H03:https" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H03" target="H03:mailboxes" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H03" target="H13" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">389</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H03" target="H13" id="1">
+  <data key="d12">reach</data>
+  <data key="d16">445</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H04" target="H04:https" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H04" target="H04:vpn-credentials" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H04" target="H07" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">445</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H04" target="H08" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">3389</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H04" target="H10" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">445</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H04" target="H11" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">22</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H05" target="H05:ftp" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H05" target="H05:partner-files" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H06" target="H06:http" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H06" target="H15" id="0">
+  <data key="d12">data_flow</data>
+  <data key="d13">F12</data>
+  <data key="d14">HTTP</data>
+  <data key="d15">intranet-requests</data>
+</edge>
+<edge source="H06" target="H15" id="1">
+  <data key="d12">reach</data>
+  <data key="d16">8090</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H06" target="ext-employee" id="0">
+  <data key="d12">data_flow</data>
+  <data key="d13">F14</data>
+  <data key="d14">HTTP</data>
+  <data key="d15">intranet-pages</data>
+</edge>
+<edge source="H07" target="H07:smb" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H07" target="H07:user-files" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H07" target="H01" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">80</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H07" target="H01" id="1">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H07" target="H03" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H07" target="H04" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H07" target="H06" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">80</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H07" target="H13" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">389</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H07" target="H13" id="1">
+  <data key="d12">reach</data>
+  <data key="d16">445</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H07" target="H14" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">445</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H07" target="H15" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">8090</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H07" target="H16" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H07" target="H17" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">8080</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H07" target="H26" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">22</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H08" target="H08:rdp" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H08" target="H08:user-files" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H08" target="H01" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">80</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H08" target="H01" id="1">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H08" target="H03" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H08" target="H04" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H08" target="H06" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">80</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H08" target="H13" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">389</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H08" target="H13" id="1">
+  <data key="d12">reach</data>
+  <data key="d16">445</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H08" target="H14" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">445</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H08" target="H15" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">8090</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H08" target="H16" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H08" target="H17" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">8080</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H08" target="H26" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">22</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H09" target="H09:polkit" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H09" target="H09:user-files" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H09" target="H01" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">80</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H09" target="H01" id="1">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H09" target="H03" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H09" target="H04" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H09" target="H06" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">80</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H09" target="H13" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">389</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H09" target="H13" id="1">
+  <data key="d12">reach</data>
+  <data key="d16">445</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H09" target="H14" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">445</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H09" target="H15" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">8090</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H09" target="H16" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H09" target="H17" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">8080</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H09" target="H26" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">22</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H10" target="H10:spooler" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H10" target="H10:user-files" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H10" target="H01" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">80</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H10" target="H01" id="1">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H10" target="H03" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H10" target="H04" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H10" target="H06" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">80</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H10" target="H13" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">389</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H10" target="H13" id="1">
+  <data key="d12">reach</data>
+  <data key="d16">445</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H10" target="H14" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">445</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H10" target="H15" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">8090</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H10" target="H16" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H10" target="H17" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">8080</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H10" target="H26" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">22</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H11" target="H11:sudo" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H11" target="H11:ssh" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H11" target="H11:user-files" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H11" target="H11:domain-admin-credentials-cached" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H11" target="H13" id="0">
+  <data key="d12">trust</data>
+  <data key="d13">T6</data>
+  <data key="d18">cached-domain-admin-credentials</data>
+  <data key="d19">root</data>
+</edge>
+<edge source="H11" target="H13" id="1">
+  <data key="d12">reach</data>
+  <data key="d16">389</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H11" target="H13" id="2">
+  <data key="d12">reach</data>
+  <data key="d16">445</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H11" target="H01" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">80</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H11" target="H01" id="1">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H11" target="H03" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H11" target="H04" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H11" target="H06" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">80</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H11" target="H14" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">445</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H11" target="H15" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">8090</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H11" target="H16" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H11" target="H17" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">8080</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H11" target="H26" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">22</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H12" target="H12:http" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H12" target="H12:user-files" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H12" target="H01" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">80</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H12" target="H01" id="1">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H12" target="H03" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H12" target="H04" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H12" target="H06" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">80</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H12" target="H13" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">389</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H12" target="H13" id="1">
+  <data key="d12">reach</data>
+  <data key="d16">445</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H12" target="H14" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">445</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H12" target="H15" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">8090</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H12" target="H16" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H12" target="H17" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">8080</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H12" target="H26" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">22</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H13" target="H13:ldap" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H13" target="H13:smb" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H13" target="H13:netlogon" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H13" target="H13:ad-database" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H13" target="H13:password-hashes" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H13" target="H14" id="0">
+  <data key="d12">trust</data>
+  <data key="d13">T7</data>
+  <data key="d18">domain-admin</data>
+  <data key="d19">root</data>
+</edge>
+<edge source="H13" target="H26" id="0">
+  <data key="d12">trust</data>
+  <data key="d13">T8</data>
+  <data key="d18">domain-admin</data>
+  <data key="d19">root</data>
+</edge>
+<edge source="H13" target="H08" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">3389</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H13" target="H19" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">5044</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H13" target="H27" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">3000</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H14" target="H14:smb" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H14" target="H14:shared-documents" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H14" target="H19" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">5044</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H14" target="H27" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">3000</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H15" target="H15:http" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H15" target="H15:internal-docs" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H15" target="H06" id="0">
+  <data key="d12">data_flow</data>
+  <data key="d13">F13</data>
+  <data key="d14">HTTP</data>
+  <data key="d15">intranet-pages</data>
+</edge>
+<edge source="H15" target="H19" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">5044</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H15" target="H27" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">3000</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H16" target="H16:https" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H16" target="H16:ssh" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H16" target="H16:source-code" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H16" target="H16:deploy-keys" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H16" target="H17" id="0">
+  <data key="d12">trust</data>
+  <data key="d13">T4</data>
+  <data key="d18">ci-deploy-key</data>
+  <data key="d19">user</data>
+</edge>
+<edge source="H16" target="H19" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">5044</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H16" target="H27" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">3000</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H17" target="H17:http" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H17" target="H17:session-data" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H17" target="H17:db-credentials" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H17" target="H20" id="0">
+  <data key="d12">data_flow</data>
+  <data key="d13">F3</data>
+  <data key="d14">MySQL</data>
+  <data key="d15">customer-records</data>
+</edge>
+<edge source="H17" target="H20" id="1">
+  <data key="d12">trust</data>
+  <data key="d13">T9</data>
+  <data key="d18">db-credentials-in-config</data>
+  <data key="d19">user</data>
+</edge>
+<edge source="H17" target="H20" id="2">
+  <data key="d12">reach</data>
+  <data key="d16">3306</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H17" target="H21" id="0">
+  <data key="d12">data_flow</data>
+  <data key="d13">F4</data>
+  <data key="d14">PostgreSQL</data>
+  <data key="d15">invoices</data>
+</edge>
+<edge source="H17" target="H21" id="1">
+  <data key="d12">reach</data>
+  <data key="d16">5432</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H17" target="H19" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">5044</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H17" target="H27" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">3000</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H18" target="H18:ssh" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H18" target="H18:kernel" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H18" target="H18:db-backups" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H18" target="H20" id="0">
+  <data key="d12">data_flow</data>
+  <data key="d13">F5</data>
+  <data key="d14">SSH</data>
+  <data key="d15">db-backup</data>
+</edge>
+<edge source="H18" target="H21" id="0">
+  <data key="d12">data_flow</data>
+  <data key="d13">F6</data>
+  <data key="d14">SSH</data>
+  <data key="d15">db-backup</data>
+</edge>
+<edge source="H18" target="H21" id="1">
+  <data key="d12">trust</data>
+  <data key="d13">T3</data>
+  <data key="d18">backup-agent-credentials</data>
+  <data key="d19">user</data>
+</edge>
+<edge source="H18" target="H22" id="0">
+  <data key="d12">data_flow</data>
+  <data key="d13">F7</data>
+  <data key="d14">SSH</data>
+  <data key="d15">db-backup</data>
+</edge>
+<edge source="H18" target="H19" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">5044</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H18" target="H27" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">3000</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H19" target="H19:logstash" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H19" target="H19:audit-logs" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H19" target="H27" id="0">
+  <data key="d12">data_flow</data>
+  <data key="d13">F10</data>
+  <data key="d14">HTTP</data>
+  <data key="d15">metrics</data>
+</edge>
+<edge source="H19" target="H27" id="1">
+  <data key="d12">reach</data>
+  <data key="d16">3000</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H20" target="H20:mysql" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H20" target="H20:kernel" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H20" target="H20:customer-pii" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H20" target="H20:payment-tokens" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H21" target="H21:postgres" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H21" target="H21:polkit" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H21" target="H21:ledger" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H21" target="H21:payroll" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H22" target="H22:postgres" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H22" target="H22:hr-records" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H23" target="H23:http" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H23" target="H23:source-checkouts" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H23" target="H01" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">80</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H23" target="H06" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">80</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H23" target="H15" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">8090</data>
+  <data key="d17">proxy:H06</data>
+</edge>
+<edge source="H23" target="H16" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">22</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H23" target="H16" id="1">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H24" target="H24:http" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H24" target="H24:test-data" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H24" target="H01" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">80</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H24" target="H06" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">80</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H24" target="H15" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">8090</data>
+  <data key="d17">proxy:H06</data>
+</edge>
+<edge source="H24" target="H16" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">22</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H24" target="H16" id="1">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H25" target="H25:sudo" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H25" target="H25:ssh" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H25" target="H25:deploy-keys" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H25" target="H16" id="0">
+  <data key="d12">trust</data>
+  <data key="d13">T5</data>
+  <data key="d18">runner-token</data>
+  <data key="d19">user</data>
+</edge>
+<edge source="H25" target="H16" id="1">
+  <data key="d12">reach</data>
+  <data key="d16">22</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H25" target="H16" id="2">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H25" target="H01" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">80</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H25" target="H06" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">80</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H25" target="H15" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">8090</data>
+  <data key="d17">proxy:H06</data>
+</edge>
+<edge source="H26" target="H26:ssh" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H26" target="H26:ssh-keys" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H26" target="H18" id="0">
+  <data key="d12">trust</data>
+  <data key="d13">T1</data>
+  <data key="d18">ssh-key</data>
+  <data key="d19">user</data>
+</edge>
+<edge source="H26" target="H18" id="1">
+  <data key="d12">reach</data>
+  <data key="d16">22</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H26" target="H20" id="0">
+  <data key="d12">trust</data>
+  <data key="d13">T2</data>
+  <data key="d18">ssh-key</data>
+  <data key="d19">user</data>
+</edge>
+<edge source="H26" target="H20" id="1">
+  <data key="d12">reach</data>
+  <data key="d16">3306</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H26" target="H07" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">445</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H26" target="H08" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">3389</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H26" target="H10" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">445</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H26" target="H11" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">22</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H26" target="H16" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">22</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H26" target="H16" id="1">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H26" target="H21" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">5432</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H26" target="H22" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">5432</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H26" target="H25" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">22</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H27" target="H27:http" id="0">
+  <data key="d12">runs</data>
+</edge>
+<edge source="H27" target="H27:dashboards" id="0">
+  <data key="d12">stores</data>
+</edge>
+<edge source="H27" target="H07" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">445</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H27" target="H08" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">3389</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H27" target="H10" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">445</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H27" target="H11" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">22</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H27" target="H16" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">22</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H27" target="H16" id="1">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H27" target="H18" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">22</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H27" target="H20" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">3306</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H27" target="H21" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">5432</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H27" target="H22" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">5432</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="H27" target="H25" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">22</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="ext-customer" target="H01" id="0">
+  <data key="d12">data_flow</data>
+  <data key="d13">F1</data>
+  <data key="d14">HTTPS</data>
+  <data key="d15">orders</data>
+</edge>
+<edge source="ext-partner" target="H05" id="0">
+  <data key="d12">data_flow</data>
+  <data key="d13">F8</data>
+  <data key="d14">FTP</data>
+  <data key="d15">partner-files</data>
+</edge>
+<edge source="ext-employee" target="H04" id="0">
+  <data key="d12">data_flow</data>
+  <data key="d13">F9</data>
+  <data key="d14">HTTPS</data>
+  <data key="d15">vpn-session</data>
+</edge>
+<edge source="ext-employee" target="H06" id="0">
+  <data key="d12">data_flow</data>
+  <data key="d13">F11</data>
+  <data key="d14">HTTP</data>
+  <data key="d15">intranet-requests</data>
+</edge>
+<edge source="internet" target="H01" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">80</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="internet" target="H01" id="1">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="internet" target="H02" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">53</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="internet" target="H03" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">25</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="internet" target="H03" id="1">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="internet" target="H04" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">443</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="internet" target="H05" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">21</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="internet" target="H06" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">80</data>
+  <data key="d17">fw</data>
+</edge>
+<edge source="internet" target="H15" id="0">
+  <data key="d12">reach</data>
+  <data key="d16">8090</data>
+  <data key="d17">proxy:H06</data>
+</edge>
+</graph></graphml>

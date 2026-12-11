@@ -1,0 +1,66 @@
+{
+  "input": "data/network_v1.1.json",
+  "warnings": [
+    "M12: name only mentions cached domain-admin credentials on H11 (T6) but it also removes ['T4', 'T9']; kept as given (machine-readable field wins)",
+    "M14: name says 'all servers' but scope is 'all-hosts'; scope applied"
+  ],
+  "graph": {
+    "nodes": 108,
+    "edges": 263
+  },
+  "reachable_pairs": 123,
+  "internet_exposed": [
+    "H01:443",
+    "H01:80",
+    "H02:53",
+    "H03:25",
+    "H03:443",
+    "H04:443",
+    "H05:21",
+    "H06:80",
+    "H15:8090*"
+  ],
+  "dfd_rule_violations": {
+    "dfd_context": [],
+    "dfd_level0": [],
+    "dfd_level1": []
+  },
+  "assumptions": [
+    {
+      "id": "A1",
+      "type": "policy-interpretation",
+      "change": "none (interpretation)",
+      "text": "Firewall policy is default-deny, intra-zone traffic included. Justification: the input contains an explicit intra-zone rule (server-lan -> server-lan H19:5044); it would be redundant if intra-zone traffic were implicitly allowed. A host can always reach its own services (loopback)."
+    },
+    {
+      "id": "A2",
+      "type": "added-field",
+      "change": "hosts[H06].proxy_routes = [{dst_host: H15, port: 8090, listen_port: 80}]",
+      "text": "H06 is a 'Reverse proxy for intranet apps' and the only rule leaving it is H06 -> H15:8090. A reverse proxy forwards application-layer requests, so whoever reaches H06:80 can send HTTP requests to Confluence on H15 without compromising H06. The firewall view alone would hide this exposure."
+    },
+    {
+      "id": "A3",
+      "type": "added-goals",
+      "change": "goals G4, G5, G6 added",
+      "text": "The three given goals cover customer data, identity and finance. Three assets with criticality >= 3 are not covered and support business-critical properties: source code/CI integrity (H16 feeds production H17 through T4), backup availability (H18 is the recovery capability against ransomware) and audit-log integrity (H19, accountability/non-repudiation)."
+    },
+    {
+      "id": "A4",
+      "type": "credential-semantics",
+      "change": "none (model parameter)",
+      "text": "vpn-credentials stored on H04 are Active Directory domain credentials (Pulse Connect Secure is typically bound to AD). The phished insider (S2) holds the domain credentials of the HR user. Domain credentials satisfy PR:L of network exploits only on domain-joined (Windows) hosts."
+    },
+    {
+      "id": "A5",
+      "type": "vulnerability-semantics",
+      "change": "none (model parameter)",
+      "text": "CVE-2018-15473 (OpenSSH user enumeration, C:L) only discloses valid user names (guest, no foothold). It is modelled as a reconnaissance enabler: when it is present on the same SSH service, the password-guessing step on MC2 has attack complexity Low instead of High."
+    },
+    {
+      "id": "A6",
+      "type": "added-data-flows",
+      "change": "data_flows F11-F14 added",
+      "text": "The input declares no data flow for the reverse proxy H06, so as a DFD process it would have no input and no output (handout Rule 4). Its role ('Reverse proxy for intranet apps'), the rule internet -> H06:80 and the rule H06 -> H15:8090 imply the request/response flows between remote users, H06 and Confluence on H15 (consistent with A2). The flows use HTTP, as the firewall allows only port 80 to H06."
+    }
+  ]
+}
