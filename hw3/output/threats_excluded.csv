@@ -1,0 +1,111 @@
+element,element_type,stride,stride_name,reason_not_feasible
+H01 web-shop,process,S,Spoofing,"no authentication weakness, credential or trust relation usable against it"
+H01 web-shop,process,R,Repudiation,attacker cannot obtain root on the host nor tamper with the central logs
+H02 dns,process,S,Spoofing,"no authentication weakness, credential or trust relation usable against it"
+H02 dns,process,T,Tampering,attacker cannot obtain code execution on the host
+H02 dns,process,E,Elevation of privilege,no exploitable vulnerability/trust gives privilege on the host
+H02 dns,process,R,Repudiation,attacker cannot obtain root on the host nor tamper with the central logs
+H02 dns,process,I,Information disclosure,attacker obtains no read access on the host
+H03 mail-gw,process,S,Spoofing,"no authentication weakness, credential or trust relation usable against it"
+H03 mail-gw,process,R,Repudiation,attacker cannot obtain root on the host nor tamper with the central logs
+H04 vpn-gw,process,S,Spoofing,"no authentication weakness, credential or trust relation usable against it"
+H05 ftp-partners,process,S,Spoofing,"no authentication weakness, credential or trust relation usable against it"
+H05 ftp-partners,process,R,Repudiation,attacker cannot obtain root on the host nor tamper with the central logs
+H06 reverse-proxy,process,S,Spoofing,"no authentication weakness, credential or trust relation usable against it"
+H06 reverse-proxy,process,T,Tampering,attacker cannot obtain code execution on the host
+H06 reverse-proxy,process,E,Elevation of privilege,no exploitable vulnerability/trust gives privilege on the host
+H06 reverse-proxy,process,R,Repudiation,attacker cannot obtain root on the host nor tamper with the central logs
+H06 reverse-proxy,process,I,Information disclosure,attacker obtains no read access on the host
+H07 ws-reception,process,R,Repudiation,attacker cannot obtain root on the host nor tamper with the central logs
+H08 ws-finance,process,S,Spoofing,"no authentication weakness, credential or trust relation usable against it"
+H08 ws-finance,process,R,Repudiation,attacker cannot obtain root on the host nor tamper with the central logs
+H09 ws-engineer,process,S,Spoofing,no attacker position can reach any service of the host and no trust relation/credential leads to it in any scenario
+H09 ws-engineer,process,T,Tampering,no attacker position can reach any service of the host and no trust relation/credential leads to it in any scenario
+H09 ws-engineer,process,R,Repudiation,no attacker position can reach any service of the host and no trust relation/credential leads to it in any scenario
+H09 ws-engineer,process,I,Information disclosure,no attacker position can reach any service of the host and no trust relation/credential leads to it in any scenario
+H09 ws-engineer,process,D,Denial of service,no attacker position can reach any service of the host and no trust relation/credential leads to it in any scenario
+H09 ws-engineer,process,E,Elevation of privilege,no attacker position can reach any service of the host and no trust relation/credential leads to it in any scenario
+H10 ws-hr,process,R,Repudiation,attacker cannot obtain root on the host nor tamper with the central logs
+H11 ws-admin,process,S,Spoofing,"no authentication weakness, credential or trust relation usable against it"
+H11 ws-admin,process,T,Tampering,attacker cannot obtain code execution on the host
+H11 ws-admin,process,E,Elevation of privilege,no exploitable vulnerability/trust gives privilege on the host
+H11 ws-admin,process,R,Repudiation,attacker cannot obtain root on the host nor tamper with the central logs
+H11 ws-admin,process,I,Information disclosure,attacker obtains no read access on the host
+H11 ws-admin,process,D,Denial of service,service not reachable by the attacker and not compromisable
+H12 printer-floor2,process,S,Spoofing,no attacker position can reach any service of the host and no trust relation/credential leads to it in any scenario
+H12 printer-floor2,process,T,Tampering,no attacker position can reach any service of the host and no trust relation/credential leads to it in any scenario
+H12 printer-floor2,process,R,Repudiation,no attacker position can reach any service of the host and no trust relation/credential leads to it in any scenario
+H12 printer-floor2,process,I,Information disclosure,no attacker position can reach any service of the host and no trust relation/credential leads to it in any scenario
+H12 printer-floor2,process,D,Denial of service,no attacker position can reach any service of the host and no trust relation/credential leads to it in any scenario
+H12 printer-floor2,process,E,Elevation of privilege,no attacker position can reach any service of the host and no trust relation/credential leads to it in any scenario
+H15 wiki,process,S,Spoofing,"no authentication weakness, credential or trust relation usable against it"
+H16 gitlab,process,S,Spoofing,"no authentication weakness, credential or trust relation usable against it"
+H19 log-server,process,S,Spoofing,"no authentication weakness, credential or trust relation usable against it"
+H22 db-hr,process,S,Spoofing,"no authentication weakness, credential or trust relation usable against it"
+H22 db-hr,process,T,Tampering,attacker cannot obtain code execution on the host
+H22 db-hr,process,E,Elevation of privilege,no exploitable vulnerability/trust gives privilege on the host
+H22 db-hr,process,R,Repudiation,attacker cannot obtain root on the host nor tamper with the central logs
+H22 db-hr,process,I,Information disclosure,attacker obtains no read access on the host
+H22 db-hr,process,D,Denial of service,service not reachable by the attacker and not compromisable
+H23 dev-ws1,process,S,Spoofing,no attacker position can reach any service of the host and no trust relation/credential leads to it in any scenario
+H23 dev-ws1,process,T,Tampering,no attacker position can reach any service of the host and no trust relation/credential leads to it in any scenario
+H23 dev-ws1,process,R,Repudiation,no attacker position can reach any service of the host and no trust relation/credential leads to it in any scenario
+H23 dev-ws1,process,I,Information disclosure,no attacker position can reach any service of the host and no trust relation/credential leads to it in any scenario
+H23 dev-ws1,process,D,Denial of service,no attacker position can reach any service of the host and no trust relation/credential leads to it in any scenario
+H23 dev-ws1,process,E,Elevation of privilege,no attacker position can reach any service of the host and no trust relation/credential leads to it in any scenario
+H24 test-cms,process,S,Spoofing,no attacker position can reach any service of the host and no trust relation/credential leads to it in any scenario
+H24 test-cms,process,T,Tampering,no attacker position can reach any service of the host and no trust relation/credential leads to it in any scenario
+H24 test-cms,process,R,Repudiation,no attacker position can reach any service of the host and no trust relation/credential leads to it in any scenario
+H24 test-cms,process,I,Information disclosure,no attacker position can reach any service of the host and no trust relation/credential leads to it in any scenario
+H24 test-cms,process,D,Denial of service,no attacker position can reach any service of the host and no trust relation/credential leads to it in any scenario
+H24 test-cms,process,E,Elevation of privilege,no attacker position can reach any service of the host and no trust relation/credential leads to it in any scenario
+H25 ci-runner,process,S,Spoofing,"no authentication weakness, credential or trust relation usable against it"
+H25 ci-runner,process,T,Tampering,attacker cannot obtain code execution on the host
+H25 ci-runner,process,E,Elevation of privilege,no exploitable vulnerability/trust gives privilege on the host
+H25 ci-runner,process,R,Repudiation,attacker cannot obtain root on the host nor tamper with the central logs
+H25 ci-runner,process,I,Information disclosure,attacker obtains no read access on the host
+H25 ci-runner,process,D,Denial of service,service not reachable by the attacker and not compromisable
+H27 monitoring,process,S,Spoofing,"no authentication weakness, credential or trust relation usable against it"
+H27 monitoring,process,T,Tampering,attacker cannot obtain code execution on the host
+H27 monitoring,process,E,Elevation of privilege,no exploitable vulnerability/trust gives privilege on the host
+H27 monitoring,process,R,Repudiation,attacker cannot obtain root on the host nor tamper with the central logs
+H27 monitoring,process,D,Denial of service,service not reachable by the attacker and not compromisable
+H02:zone-files,data_store,T,Tampering,attacker cannot obtain user access on H02
+H02:zone-files,data_store,I,Information disclosure,attacker cannot obtain read access on H02
+H02:zone-files,data_store,D,Denial of service,attacker cannot obtain user access on H02
+H09:user-files,data_store,T,Tampering,attacker cannot obtain user access on H09
+H09:user-files,data_store,I,Information disclosure,attacker cannot obtain read access on H09
+H09:user-files,data_store,D,Denial of service,attacker cannot obtain user access on H09
+H11:user-files,data_store,T,Tampering,attacker cannot obtain user access on H11
+H11:user-files,data_store,I,Information disclosure,attacker cannot obtain read access on H11
+H11:user-files,data_store,D,Denial of service,attacker cannot obtain user access on H11
+H11:domain-admin-credentials-cached,data_store,T,Tampering,attacker cannot obtain user access on H11
+H11:domain-admin-credentials-cached,data_store,I,Information disclosure,attacker cannot obtain read access on H11
+H11:domain-admin-credentials-cached,data_store,D,Denial of service,attacker cannot obtain user access on H11
+H12:user-files,data_store,T,Tampering,attacker cannot obtain user access on H12
+H12:user-files,data_store,I,Information disclosure,attacker cannot obtain read access on H12
+H12:user-files,data_store,D,Denial of service,attacker cannot obtain user access on H12
+H22:hr-records,data_store,T,Tampering,attacker cannot obtain user access on H22
+H22:hr-records,data_store,I,Information disclosure,attacker cannot obtain read access on H22
+H22:hr-records,data_store,D,Denial of service,attacker cannot obtain user access on H22
+H23:source-checkouts,data_store,T,Tampering,attacker cannot obtain user access on H23
+H23:source-checkouts,data_store,I,Information disclosure,attacker cannot obtain read access on H23
+H23:source-checkouts,data_store,D,Denial of service,attacker cannot obtain user access on H23
+H24:test-data,data_store,T,Tampering,attacker cannot obtain user access on H24
+H24:test-data,data_store,I,Information disclosure,attacker cannot obtain read access on H24
+H24:test-data,data_store,D,Denial of service,attacker cannot obtain user access on H24
+H25:deploy-keys,data_store,T,Tampering,attacker cannot obtain user access on H25
+H25:deploy-keys,data_store,I,Information disclosure,attacker cannot obtain read access on H25
+H25:deploy-keys,data_store,D,Denial of service,attacker cannot obtain user access on H25
+H27:dashboards,data_store,T,Tampering,attacker cannot obtain user access on H27
+H27:dashboards,data_store,D,Denial of service,attacker cannot obtain user access on H27
+"F11 ext-employee->H06 (intranet-requests, HTTP)",data_flow,T,Tampering,no endpoint compromisable and no on-path position for the attacker
+"F11 ext-employee->H06 (intranet-requests, HTTP)",data_flow,I,Information disclosure,no endpoint compromisable and no on-path position for the attacker
+"F14 H06->ext-employee (intranet-pages, HTTP)",data_flow,T,Tampering,no endpoint compromisable and no on-path position for the attacker
+"F14 H06->ext-employee (intranet-pages, HTTP)",data_flow,I,Information disclosure,no endpoint compromisable and no on-path position for the attacker
+"F14 H06->ext-employee (intranet-pages, HTTP)",data_flow,D,Denial of service,no endpoint compromisable and no on-path position for the attacker
+T5 H25->H16 (runner-token),credential_flow,I,Information disclosure,attacker cannot obtain the required privilege on H25
+T6 H11->H13 (cached-domain-admin-credentials),credential_flow,I,Information disclosure,attacker cannot obtain the required privilege on H11
+ext-customer,external_entity,S,Spoofing,no evidence in the model (entity authenticates through a service the attacker cannot subvert)
+ext-employee,external_entity,R,Repudiation,no evidence in the model (entity authenticates through a service the attacker cannot subvert)
+ext-partner,external_entity,R,Repudiation,no evidence in the model (entity authenticates through a service the attacker cannot subvert)
